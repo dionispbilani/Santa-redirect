@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>Redirect</title>
+    <script>
+      // Redirect to the Apps Script web app
+      window.location.href = "https://script.google.com/macros/s/AKfycbxDw7MZLRwAmGQ5MsaPamBslFCt7vBBqje_ARyY7_fmxcFMmCyIINROCG0srzP7wY_0/exec";
+    </script>
+  </head>
+  <body>
+    <p>Redirecting… Please wait.</p>
+  </body>
+</html>
